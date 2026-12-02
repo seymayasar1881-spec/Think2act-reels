@@ -15,7 +15,7 @@
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:#111;font-family:"Inter",sans-serif;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;-webkit-font-smoothing:antialiased}
   .slide{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;background:var(--ink)}
-  .disp{font-family:"Inter Display","Inter",sans-serif}
+  .disp{font-family:"Inter Display","Inter",sans-serif;font-variant-numeric:tabular-nums}
 
   /* chrome */
   .top{position:absolute;top:56px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;z-index:5;font-weight:700;font-size:26px;letter-spacing:.02em}
@@ -308,7 +308,7 @@
 <!-- 9 WEBINAR -->
 <section class="slide s9" id="s9">
   <div class="top"><span class="k">Webinar Serisi</span><span class="tag">09 / 12</span></div>
-  <div class="big2 disp">20+<small>webinar</small></div>
+  <div class="big2 disp"><span class="cnt">20+</span><small>webinar</small></div>
   <div class="lead2">Deneyimi olanla merak edeni buluşturduk. Sorular canlı yayında, cevaplar ilk ağızdan.</div>
   <div class="special">
     <div><span class="lbl">ÖZEL OTURUM</span><div class="nm">Prof. Dr. Hasan Mandal</div><div class="rl">İTÜ Rektörü</div></div>
@@ -378,5 +378,6 @@
   <div class="bot" style="opacity:1;font-weight:800"><span>@think2actorg</span><span>think2act.org</span></div>
 </section>
 
+<script src="anim.js"></script>
 </body>
 </html>
