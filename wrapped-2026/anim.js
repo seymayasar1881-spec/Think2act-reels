@@ -14,8 +14,7 @@
   // effects: up, left, pop, fade, bar
   // counts: [selector, from, to, delay, {suffix, plain, dur, stagger}]
   const S = {
-    s1: { dur: 5, fx: [['.bigLogo', 'up', 0.1], ['.year', 'pop', 0.3], ['.wr', 'up', 1.0], ['.sub', 'up', 1.4], ['.bot', 'up', 1.9]],
-          counts: [['.year', 2000, 2026, 0.35, { plain: true, dur: 1.4 }]] },
+    s1: { dur: 5, fx: [['.bigLogo', 'up', 0.1], ['.year', 'left', 0.3], ['.wr', 'up', 1.0], ['.sub', 'up', 1.4], ['.bot', 'up', 1.9]] },
     s2: { dur: 5, fx: [['.top', 'up', 0], ['h1', 'up', 0.25], ['p', 'up', 1.0], ['.bot', 'up', 1.5]] },
     s3: { dur: 6, fx: [['.top', 'up', 0], ['.stat', 'left', 0.3, 0.35], ['.note', 'up', 1.9], ['.bot', 'up', 2.3]],
           counts: [['.stat .n', 0, [34, 45, 25000], 0.4, { stagger: 0.35, suffix: ['', '', '+'] }]] },
